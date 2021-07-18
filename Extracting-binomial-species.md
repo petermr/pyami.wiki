@@ -19,8 +19,8 @@ Another example:
 
 >Background: The plants belonging to the Ocimum genus of the Lamiaceae family are considered to be a rich source
 >of essential oils which have expressed biological activity and use in different area of human activity. There is a great
->variety of chemotypes within the same basil species. Essential oils from three different cultivars of basil, O. basilicum var.
->purpureum, O. basilicum var. thyrsiflora, and O. citriodorum Vis. were the subjects of our investigations.
+>variety of chemotypes within the same basil species. Essential oils from three different cultivars of basil, <i>O. basilicum var.
+>purpureum</i>, <i>O. basilicum var. thyrsiflora</i>, and <i>O. citriodorum Vis.</i> were the subjects of our investigations.
 
 Here we have to translate <i>O. basilicum</i> and <i>O. citriodorum</i> to their full names, neither of which is given. The genus can be identified as <i>Ocimum</i>.
 
