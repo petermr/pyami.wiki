@@ -56,3 +56,13 @@ with later:
 * write XPath filter in `pyami`
 * create namespace in `Ctree` for extracted species
 * create `CProject` aggregate of common species abbreviations (e.g. `E. coli`)
+
+# TESTS
+* extract italic phrases (schematic only - the details will refine)
+````
+pyami -p ${oil26} \
+    --glob "*/sections/**/*_p.xml" \
+    --filter "xpath('.//italic') \
+    --combine list \
+    --output ${home/italic/list.xml} \
+````
