@@ -23,7 +23,9 @@ Test fails. Create the an empty file ("py4ami/resources/amidicts/dict1.xml"):
 ````
         self.dict1 = Path(Path(__file__).parent.parent, "py4ami/resources/amidicts/dict1.xml")
 ````
+
 ## run it
+
 ## Test passes!
 
 ## Add another test
@@ -33,6 +35,7 @@ Test fails. Create the an empty file ("py4ami/resources/amidicts/dict1.xml"):
         root = etree.parse(str(self.dict1))
         assert root is not None
 ````
+
 ## Test fails!
 edit the file (dict1.xml):
 ````
