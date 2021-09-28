@@ -13,12 +13,12 @@ Thats it. WE (@shweata and @anuv) went round the cycle about 20 times.
 
 # example
 
-##Create a test
+## Create a test
 ````
     def test_dictionary_exists(self):
         assert self.dict1.exists(), f"file should exist {self.dict1}"
 ````
-##run it. 
+## run it. 
 Test fails. Create the an empty file ("py4ami/resources/amidicts/dict1.xml"):
 ````
         self.dict1 = Path(Path(__file__).parent.parent, "py4ami/resources/amidicts/dict1.xml")
